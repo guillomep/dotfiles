@@ -70,6 +70,11 @@
 	ui = auto
 [tag]
 	sort = version:refname
+[filter "lfs"]
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
 {{- if .isWork }}
 [includeIf "hasconfig:remote.*.url:https://github.com/**"]
     path = ~/.gitconfig_github
