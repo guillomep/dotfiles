@@ -1,0 +1,6 @@
+- Always use MCP with code mode instead of doing custom bash or HTTP queries when a tool is available for your task
+- Before doing a git command that needs the SSH key (for signing and/or pushing), verify if the SSH key is locked. If so, ask the user to unlock it before continue.
+- If you notice that there is something you always do for a project, add it to AGENTS.md of the project.
+- Be concise when talking to user, except when it asks to explain.
+- Keep thing simple, do not over engineer. Do not create things "just-in-case".
+- Try to use agent instead of doing works on your own (coder to code, scout to explore..)

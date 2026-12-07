@@ -1,6 +1,8 @@
 {{- $email := promptStringOnce . "email" "What is your email address" -}}
 {{- $isWork := promptBoolOnce . "isWork" "Is it your work computer" -}}
 {{- $sshPublicKeyPath := promptStringOnce . "sshPublicKeyPath" "Path of SSH public key" -}}
+{{- $keepassxcDatabase := promptStringOnce . "keepassxcDatabase" "Path of KeePassXC database" -}}
+{{- $forgejoTokenEntry := promptStringOnce . "forgejoTokenEntry" "KeePassXC entry path for Forgejo token" -}}
 {{- $personalEmail := "" -}}
 {{- if $isWork -}}
 {{- $personalEmail = promptStringOnce . "personalEmail" "What is your personal email address" -}}
@@ -14,9 +16,14 @@
   email = {{ $email | quote }}
   isWork = {{ $isWork }}
   sshPublicKeyPath = {{ $sshPublicKeyPath | quote }}
+  keepassxcDatabase = {{ $keepassxcDatabase | quote }}
+  forgejoTokenEntry = {{ $forgejoTokenEntry | quote }}
   {{- if $isWork }}
   personalEmail = {{ $personalEmail | quote }}
   {{- end }}
+
+[keepassxc]
+  database = {{ $keepassxcDatabase | quote }}
 
 {{- $aiEnable := promptBool "Use AI" }}
 {{- if $aiEnable }}

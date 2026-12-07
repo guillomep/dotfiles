@@ -1,0 +1,37 @@
+{
+  "palettePreset": "custom",
+  "palette": {
+    "brand": { "fg": "#eceae4", "bg": "#1e1e1c" },
+    "provider": { "fg": "#7aa2f7", "bg": "#262624" },
+    "model": { "fg": "#d97757", "bg": "#262624" },
+    "thinking": { "fg": "#cc8968", "bg": "#262624" },
+    "cwd": { "fg": "#73c991", "bg": "#262624" },
+    "branch": { "fg": "#73c991", "bg": "#262624" },
+    "tools": { "fg": "#e5b567", "bg": "#262624" },
+    "context": { "fg": "#eceae4", "bg": "#262624" },
+    "tokens": { "fg": "#73c991", "bg": "#262624" },
+    "cache": { "fg": "#9c988e", "bg": "#262624" },
+    "cost": { "fg": "#e06c75", "bg": "#262624" },
+    "time": { "fg": "#9c988e", "bg": "#262624" },
+    "turn": { "fg": "#eceae4", "bg": "#262624" }
+  },
+  "density": "compact",
+  "separator": "powerline",
+  "segments": [
+    "model",
+    "thinking",
+    "cwd",
+    "branch",
+    "tools",
+    "context",
+    "cost",
+    "cache"
+  ],
+  "segmentText": {
+    "model": {
+      "truncationLength": 36,
+      "truncationSymbol": "…",
+      "truncationDirection": "start"
+    }
+  }
+}

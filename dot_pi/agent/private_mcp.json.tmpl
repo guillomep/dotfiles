@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "forgejo": {
+      "command": "forgejo-mcp",
+      "args": [
+        "--transport",
+        "stdio",
+        "--url",
+        "https://git.home.lesperrin.com"
+      ],
+      "env": {
+        "FORGEJO_USER_AGENT": "forgejo-mcp/1.0.0",
+        "FORGEJO_ACCESS_TOKEN": {{ (keepassxc .forgejoTokenEntry).Password | toJson }}
+      },
+      "enabled": true,
+      "description": "Forgejo Git repository access"
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp",
+      "exposure": "direct",
+      "enabled": true
+    }
+  }
+}
